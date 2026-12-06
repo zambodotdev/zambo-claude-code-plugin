@@ -1,0 +1,1 @@
+{"metadata":{"description":"Zambo: the verifiable work layer for AI.","version":"1.0.0"},"name":"zambo","owner":{"name":"Brennan Zambo","url":"https://zambo.dev"},"plugins":[{"description":"Zambo for Claude Code: 153 tools, cross-AI handover, and a verifiable receipt for every job.","name":"zambo","source":"./","version":"1.0.0"}]}
